@@ -1,76 +1,67 @@
-"""Ask Inola Resolver every question about every launch in one batch.
+"""Ask Inola Resolver every question about every launch in one batch, with the Inola Python SDK.
 
 Usage:  python run.py submit | status | fetch
 Input:  data/launches.jsonl, one launch per line: title, what_it_is, post, launched, comments, upvotes.
-        Two batch lines per launch: the feed card (title + first 220 characters) with the "card" questions,
-        and the title + description with the "excerpt" questions (questions.json).
+        Two questionnaires: questions-card.json is asked of the feed card (title + first 220 characters),
+        questions-excerpt.json of the title and description. Both go into one batch file.
 Output: results/resolver.jsonl: per launch, a score from 0 to 1 for each closed question and the quotes for each open one.
 Key:    INOLA_API_KEY in the environment.
 """
 import json
-import os
 import sys
 from pathlib import Path
 
-import requests
+from inola_sdk import InolaClient, Questionnaire
 
 HERE = Path(__file__).parent
-API = "https://api.inola.ai/v1"
 STATE = HERE / "batch-state.json"
+MODEL = "resolver-mini"
 CARD_CHARS = 220
+UNSURE_MAX = 0.5  # an open answer counts only when the model is fairly sure the text holds one
 
 
 def launch_id(row: dict) -> str:
     return row["post"].rstrip("/").rsplit("/", 1)[1][:8]
 
 
-def head() -> dict:
-    return {"Authorization": f"Bearer {os.environ['INOLA_API_KEY']}"}
+def questionnaires() -> dict[str, Questionnaire]:
+    return {part: Questionnaire.load(HERE / f"questions-{part}.json") for part in ("card", "excerpt")}
 
 
-def submit() -> None:
-    questions = json.loads((HERE / "questions.json").read_text())
-    lines = []
+def submit(client: InolaClient) -> None:
+    cards, excerpts = {}, {}
     for r in map(json.loads, (HERE / "data" / "launches.jsonl").read_text().splitlines()):
         desc = r["what_it_is"].replace("\r\n", "\n")
-        texts = {"card": f"{r['title']}\n\n{desc[:CARD_CHARS]}", "excerpt": f"{r['title']}\n\n{desc}"}
-        for part, text in texts.items():
-            lines.append(json.dumps({"custom_id": f"{launch_id(r)}:{part}", "url": "/v1/infer", "body": {
-                "model": "resolver-mini", "input": {"state": text, "questions": questions[part]}}}))
-    path = HERE / "batch_input.jsonl"
-    path.write_text("\n".join(lines) + "\n")
-    with path.open("rb") as f:
-        up = requests.post(f"{API}/files", headers=head(), data={"purpose": "batch"}, files={"file": f}, timeout=120)
-    up.raise_for_status()
-    b = requests.post(f"{API}/batches", headers=head(),
-                      json={"input_file_id": up.json()["id"], "completion_window": "24h"}, timeout=60)
-    b.raise_for_status()
-    STATE.write_text(json.dumps({"batch": b.json()["id"]}))
-    print("submitted", b.json()["id"], len(lines), "lines")
+        cards[f"{launch_id(r)}:card"] = f"{r['title']}\n\n{desc[:CARD_CHARS]}"
+        excerpts[f"{launch_id(r)}:excerpt"] = f"{r['title']}\n\n{desc}"
+    q = questionnaires()
+    lines = client.batches.lines(cards, q["card"], model=MODEL) + client.batches.lines(excerpts, q["excerpt"], model=MODEL)
+    batch = client.batches.create(client.files.create(lines).id)
+    STATE.write_text(json.dumps({"batch": batch.id}))
+    print("submitted", batch.id, len(lines), "lines")
 
 
-def status() -> dict:
-    b = requests.get(f"{API}/batches/{json.loads(STATE.read_text())['batch']}", headers=head(), timeout=60).json()
-    print(b["status"], b.get("request_counts"), b.get("usage"))
-    return b
+def status(client: InolaClient):
+    batch = client.batches.retrieve(json.loads(STATE.read_text())["batch"])
+    print(batch.status, batch.request_counts, batch.usage)
+    return batch
 
 
-def fetch(unsure_max: float = 0.5) -> None:
-    b = status()
-    if not b.get("output_file_id"):
+def fetch(client: InolaClient) -> None:
+    batch = status(client)
+    if not batch.done:
         sys.exit("not ready yet")
-    r = requests.get(f"{API}/files/{b['output_file_id']}/content", headers=head(), timeout=120)
-    r.raise_for_status()
     rows: dict[str, dict] = {}
-    for line in filter(str.strip, r.text.splitlines()):
-        item = json.loads(line)
-        lid = item["custom_id"].split(":")[0]
+    for result in client.batches.results(batch):
+        lid = result.custom_id.split(":")[0]
         row = rows.setdefault(lid, {"id": lid})
-        for k, a in item["response"]["body"]["output"]["answers"].items():
-            if a["type"] == "noul":
-                row[k] = round(a["noul"], 4)
-            else:
-                row[k] = [s["text"] for s in a["spans"]] if a["unsure"] < unsure_max else []
+        if result.response is None:
+            print("failed:", result.custom_id, result.error)
+            continue
+        for name, a in result.response.nouls.items():
+            row[name] = round(a.noul, 4)
+        for name, a in result.response.quotes.items():
+            row[name] = [s.text for s in a.spans] if (a.unsure or 0) < UNSURE_MAX else []
     with (HERE / "results" / "resolver.jsonl").open("w") as out:
         for row in rows.values():
             out.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -78,4 +69,5 @@ def fetch(unsure_max: float = 0.5) -> None:
 
 
 if __name__ == "__main__":
-    {"submit": submit, "status": status, "fetch": fetch}[sys.argv[1]]()
+    with InolaClient() as client:
+        {"submit": submit, "status": status, "fetch": fetch}[sys.argv[1]](client)

@@ -43,19 +43,19 @@ include builders' own replies, so the differences are hints, not proof.
 1. **Collect.** The launches were read through the AI Lounge MCP server (`launches_and_beta`, one call per category)
    into `data/launches.jsonl`. The texts are written by other members, so they are not in this repository;
    `results/launches.csv` links to each post.
-2. **Ask.** `run.py` sends every question in `questions.json` to Inola Resolver as one batch file: two lines per
-   launch, the feed card (title and the first 220 characters) and the description (about 400 characters, as AI
+2. **Ask.** `run.py` uses the Inola Python SDK: two questionnaires (`questions-card.json`, `questions-excerpt.json`)
+   go to Inola Resolver as one batch file, two lines per launch: the feed card (title and the first 220 characters) and the description (about 400 characters, as AI
    Lounge returns it). 120 lines, 33,849 input tokens, done in 41 seconds.
 3. **Check.** I read all 60 launches against the answers. For first person and concrete numbers the table uses my
    own labels, and the AI tools named by each launch were grouped by hand from Resolver's quotes
-   (`results/manual.json`).
+   (`results/manual.json`). The "free" count is from my reading too: the model's price quotes move a little between runs.
 4. **Count.** `analyze.py` relates the answers to comments, counts asks, prices and tools, and writes
    `results/launches.csv`.
 
 ## Run it yourself
 
 ```bash
-pip install requests
+pip install "inola-sdk @ git+https://github.com/inola-ai/sdk-python@64c4828d5facf03426fde0657539a149bcb8b907"  # SDK 1.1.0
 export INOLA_API_KEY=...     # free key at inola.ai, no card
 # put your launches into data/launches.jsonl: title, what_it_is, post, launched, comments, upvotes
 python run.py submit && python run.py status && python run.py fetch
@@ -66,4 +66,4 @@ The launch of Inola Resolver on AI Lounge, with a video of it answering question
 https://ai.lounge.ai/p/8c21c644-a047-4e32-b744-b81614268f52
 
 Model: [Inola](https://inola.ai/?utm_source=github&utm_medium=repo&utm_campaign=ai-experiments) Resolver, via the
-Batch API.
+Batch API and the [Inola Python SDK](https://github.com/inola-ai/sdk-python) 1.1.0.

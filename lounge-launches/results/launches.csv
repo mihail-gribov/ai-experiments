@@ -1,61 +1,61 @@
-id,title,post,launched,comments,upvotes,first_person,concrete,problem,ask,ask_quote,price_quote,tools
-ed072a7f,Vellum: private comments pinned to any web page,https://ai.lounge.ai/p/ed072a7f-e1eb-44ec-9f39-762bf9eec705,2026-12-30,1,3,0,1,0.7246,0.171,,,
-c0010c63,Gothelper: one desk for all your Claude Code sessions on Windows,https://ai.lounge.ai/p/c0010c63-3a6b-46bb-b054-62fe8ce0f870,2026-12-30,3,5,0,1,0.9272,0.0246,,,Claude Code
-f830ae3d,ResearchIQ – Agentic RAG Research Assistant,https://ai.lounge.ai/p/f830ae3d-4295-47e8-aec3-96edafdda206,2026-12-30,0,2,0,0,0.0055,0.0179,,,LangGraph
-1e7a2f5b,Dystopian Team,https://ai.lounge.ai/p/1e7a2f5b-9364-4bcd-b3a9-e1c1175600fd,2026-12-30,3,4,1,0,0.004,0.0284,,,Claude Code
-51eb47d9,"Héon: a calm, native Mac browser where you write your own extensions with Claude",https://ai.lounge.ai/p/51eb47d9-4345-4425-8f63-c52d67ac761d,2026-12-30,5,5,1,0,0.045,0.0503,,,Claude
-cc320874,Appwalk: let AI walk your app and find the bugs before your users do,https://ai.lounge.ai/p/cc320874-0c26-4d30-b245-9cf5c6a7f21a,2026-12-30,4,6,0,1,0.2025,0.0195,,,"Claude, ChatGPT"
-d4ce3542,C4MP,https://ai.lounge.ai/p/d4ce3542-03c4-4ab0-878d-4a5cdd551930,2026-12-30,1,4,0,0,0.0109,0.008,,,"Claude Code, Codex, Cursor"
-8f0318da,XTOV Automation Workflow Architect,https://ai.lounge.ai/p/8f0318da-8a8e-48e6-bd43-1d9b89a86165,2026-12-30,2,2,1,0,0.0324,0.0531,,,n8n
-3c5934ff,Deskfile,https://ai.lounge.ai/p/3c5934ff-7160-4799-beb7-d25092effe48,2026-12-30,2,2,0,0,0.0118,0.0191,,free,Claude
-410c35c5,vilu,https://ai.lounge.ai/p/410c35c5-b01e-464b-a5a2-d1d86caa892e,2026-12-29,1,4,1,0,0.013,0.0225,,,"Claude Code, Codex, OpenCode"
-f6ba2433,Hack Shield: an open model that stops AI agents from obeying hidden instructions,https://ai.lounge.ai/p/f6ba2433-aa43-4872-b0f9-bcd72a171f81,2026-12-29,4,4,1,0,0.6088,0.0366,,,
-cbd6beb7,Dory lets you edit the SQL behind an AI-generated chart,https://ai.lounge.ai/p/cbd6beb7-5677-49e9-ac79-fe3b6cbc9445,2026-12-29,1,2,1,1,0.0536,0.0203,,,
-366007fe,"Caprock: Claude Code, Codex and other coding agents in one window",https://ai.lounge.ai/p/366007fe-9915-4289-8949-5e76eb676259,2026-12-29,7,2,1,0,0.7576,0.0206,,free,"Claude Code, Codex, OpenCode, Gemini"
-56a0fb0b,Blob: a slime mold simulation that runs in your browser,https://ai.lounge.ai/p/56a0fb0b-2e62-4120-bdcf-954ee02c80dc,2026-12-29,1,1,0,0,0.0026,0.021,,,
-016b8fa4,Desktop Buddy: a little AI character that lives on your Windows desktop,https://ai.lounge.ai/p/016b8fa4-3925-4dc6-8dff-10c274c4b80d,2026-12-29,1,4,0,0,0.0019,0.03,,,Qwen
-79828393,Justitia Tribunal v1.0.1 — Adversarial Multi-Agent Review Courtroom,https://ai.lounge.ai/p/79828393-9f93-4077-9555-affc8fca993e,2026-12-29,2,4,0,0,0.5082,0.053,,,Antigravity
-b5ff060e,Recordo: an ADHD planner you can use from ChatGPT or Claude,https://ai.lounge.ai/p/b5ff060e-4bfc-4daa-8c7f-1ea9961b95ca,2026-12-29,1,3,1,0,0.7687,0.8337,feedback from people who live in those tools,,"Claude, ChatGPT"
-10bc0f5d,Anonymous V2 (Open Source - We Are LEGION),https://ai.lounge.ai/p/10bc0f5d-1525-4c94-b7a7-f8de31402196,2026-12-29,1,3,0,0,0.009,0.0273,,,
-5e22e17b,MachinePass: find public university lab machines and their published rates,https://ai.lounge.ai/p/5e22e17b-21f9-4db1-bc99-ea95bb4552e1,2026-12-29,1,2,0,1,0.0026,0.0468,,free,
-a855ec35,"Arch Task Manager: Windows Task Manager, rebuilt for Linux",https://ai.lounge.ai/p/a855ec35-b8fd-4457-b13c-0e76e0315202,2026-12-28,1,5,1,0,0.7816,0.0241,,free,Claude Code
-89db4958,CONECTA CITY 3D,https://ai.lounge.ai/p/89db4958-5cfb-4451-b5c2-6be879f40327,2026-12-28,2,3,0,0,0.0039,0.0472,,free,
-76ab7565,Noventra Apps: six iPhone and iPad apps by one developer,https://ai.lounge.ai/p/76ab7565-bce3-4aca-9cd4-7a5ebe65f6a7,2026-12-28,2,2,1,1,0.0012,0.0364,,free to download | six,
-3059cace,Code Assist,https://ai.lounge.ai/p/3059cace-181f-46df-b95c-4dfc9c832431,2026-12-28,2,5,0,0,0.0093,0.0125,,,
-9b009c9c,DoomTerminal,https://ai.lounge.ai/p/9b009c9c-abcb-49f3-b59b-02fcf6610870,2026-12-28,1,1,0,1,0.0017,0.0438,,,
-b092c7ff,Agent Egress Gateway,https://ai.lounge.ai/p/b092c7ff-df3f-40d6-8a95-e284ed92cf1d,2026-12-28,1,4,1,0,0.3502,0.0126,,,
-361e1fda,"Bubbles: context you save once, for every AI app and your terminal",https://ai.lounge.ai/p/361e1fda-fde6-4675-bb82-6effe674249a,2026-12-28,2,2,1,0,0.0083,0.0109,,,"Claude, ChatGPT, Cursor, Gemini, Grok, Perplexity"
-2310195a,"LLMs, why so emotional? Emotion vectors in Llama 3.1 8B, word by word",https://ai.lounge.ai/p/2310195a-0cdf-44b6-b7b2-b3cfe2911b88,2026-12-30,0,4,0,1,0.0777,0.0119,,,Llama
-456fe2a2,Consciousness & AI — Masashi Awata’s Research Portfolio,https://ai.lounge.ai/p/456fe2a2-1c4d-4427-9dd9-b629450e73fe,2026-12-30,2,2,1,0,0.2058,0.0499,Try Yokeru Watashi | Use your mouse to dodge the noi | Keep the Self,,
-37493317,Vireo is my free AI speech coach,https://ai.lounge.ai/p/37493317-6b93-4e7f-a59d-5ce29fb37ee4,2026-12-29,1,1,1,0,0.741,0.0536,,free,
-a6c6f9ff,ReportAI — Local AI for government reports and action plans,https://ai.lounge.ai/p/a6c6f9ff-3ada-44b9-bd57-7a56457b8aed,2026-12-29,2,4,1,1,0.7452,0.0338,,,
-9ce79b35,Galaxy Movies,https://ai.lounge.ai/p/9ce79b35-68c0-4838-9089-b1ed21ddc518,2026-12-28,2,4,1,0,0.7615,0.0221,,free,
-e619d858,Superintelligence 1,https://ai.lounge.ai/p/e619d858-ef0e-4b70-82bf-ed7db7ffd56a,2026-12-28,2,3,0,0,0.0023,0.02,,,
-dcfa34db,SlopRadar: an AI text detector that marks every word and states its error rate,https://ai.lounge.ai/p/dcfa34db-645b-4e8e-8197-08ccf6897dec,2026-12-28,4,1,1,0,0.3737,0.0347,,,
-0cb01455,CV Builder ATS,https://ai.lounge.ai/p/0cb01455-e0af-459e-b740-4b08f56af080,2026-12-30,0,2,0,0,0.4246,0.9531,honest UX and ATS-scoring feedback,,
-e67e515e,dmSH,https://ai.lounge.ai/p/e67e515e-3690-45bd-a522-c48824c92ffa,2026-12-29,1,2,0,0,0.0021,0.036,,,
-b69a8ac0,OVT Enterprise AI Workflow Execution Assurance Framework and Decision Engine,https://ai.lounge.ai/p/b69a8ac0-61c1-4ec6-b50b-93da9aaa5367,2026-12-29,2,2,0,0,0.034,0.0071,,,
-f35e501f,Bitvault,https://ai.lounge.ai/p/f35e501f-62cb-4b4a-b8a2-f4c28dd22fb4,2026-12-29,1,3,0,1,0.003,0.0141,,,
-652c6255,Linkguard,https://ai.lounge.ai/p/652c6255-c72c-406c-bf5c-db3c70d170dd,2026-12-28,2,2,1,1,0.8635,0.0418,,,
-514074ab,Github contribution tracker,https://ai.lounge.ai/p/514074ab-6b17-435e-b9b6-9cdec29f1960,2026-12-28,1,3,0,0,0.1126,0.0214,,,
-8e5d195d,SmartMasterOFai,https://ai.lounge.ai/p/8e5d195d-3e51-46ed-bb35-85257906720e,2026-12-30,0,2,0,1,0.0018,0.0348,,,
-b302d92b,EtherLark,https://ai.lounge.ai/p/b302d92b-85dd-49a1-9ab2-62d50d823ee2,2026-12-30,2,2,1,0,0.0097,0.0251,,,Claude Code
-a1302bca,multimodal-lost-person-search,https://ai.lounge.ai/p/a1302bca-f307-43cf-bd87-0df129781b2f,2026-12-29,2,2,1,0,0.0029,0.0744,,,
-9650c51d,n8n-mcp-docker-fixes: Production Fixes for MCP 2026-07-28,https://ai.lounge.ai/p/9650c51d-2777-4827-9140-1725960fa605,2026-12-29,2,4,0,0,0.5826,0.0266,,,n8n
-02e026c6,Dakrunner,https://ai.lounge.ai/p/02e026c6-b8e9-4106-a3f0-d03a8cf2b382,2026-12-29,4,3,1,0,0.5266,0.0397,,,
-d9cef6f8,Dashtxtastic: turn your AI agent's markdown into a dashboard you can share,https://ai.lounge.ai/p/d9cef6f8-bc9b-4340-b506-bd6c58d9b7b3,2026-12-29,5,3,1,0,0.7905,0.0261,,,Claude Code
-d044a40e,"ConteXtube & Context Cloud Studio: One World, Many Forms",https://ai.lounge.ai/p/d044a40e-5b4b-450e-9100-be519bd8590d,2026-12-28,3,4,0,0,0.051,0.0355,,,
-02029e67,whirl: a radial file converter for Linux desktops,https://ai.lounge.ai/p/02029e67-5cc8-4adc-85fe-e3e9fa0ff955,2026-12-30,1,3,0,1,0.0034,0.0249,,,
-17a6a6d4,BCG-Financial-Analysis,https://ai.lounge.ai/p/17a6a6d4-8254-4189-b5e2-d7fb6da97af5,2026-12-30,0,1,0,0,0.0022,0.0176,,,
-1ec3adb5,Combat AI for VCMI - open Heroes of Might and Magic 3,https://ai.lounge.ai/p/1ec3adb5-d407-4bea-be58-8a9bc4b664ce,2026-12-30,0,3,0,0,0.0408,0.0151,,,
-fbb2a36b,KALIDDA AI,https://ai.lounge.ai/p/fbb2a36b-e7a1-462d-9872-7e6569debce1,2026-12-30,2,4,0,0,0.0379,0.0225,,,
-a389fb40,"Reelflex: paste your website address, get a finished video ad",https://ai.lounge.ai/p/a389fb40-e814-4c8a-9bee-d32e4bf57752,2026-12-30,1,2,1,0,0.0098,0.0285,,first ad is free,
-2e6e49c4,"multiplayer prop-hunt game developed by DevBhoomi Games, with online and offline",https://ai.lounge.ai/p/2e6e49c4-a1c9-4604-b408-ea7b8700260f,2026-12-29,1,1,0,0,0.0026,0.0274,,,
-fdd08bd4,My Sam,https://ai.lounge.ai/p/fdd08bd4-a57d-449b-97bd-71b0b56046a6,2026-12-29,2,1,0,0,0.0062,0.0154,,,
-cfc83651,Branchbox,https://ai.lounge.ai/p/cfc83651-8f33-412e-9482-eb295dffb45b,2026-12-29,1,1,1,0,0.003,0.97,share feedback | beta testers | try it,,
-f92ac480,The City of Darkness,https://ai.lounge.ai/p/f92ac480-bb0e-40a1-ac0a-9cade069477a,2026-12-29,3,3,1,0,0.0137,0.7246,lend spare CPU or GPU power | inviting people,,
-df18b236,Gentleman's Global Business System Demo,https://ai.lounge.ai/p/df18b236-a897-48e8-9e94-4811eb1f0507,2026-12-29,2,2,0,0,0.0039,0.8574,tell me what is unclear or missing before a real business would agree to a small paid pilot. | Try the live sample demo,,
-088b688b,ZoneIA: the French-language directory of AI tools,https://ai.lounge.ai/p/088b688b-5dce-430f-9cc2-f627cdecfbce,2026-12-28,2,2,1,1,0.0045,0.0591,,,
-89d25f16,Denkmal TD2,https://ai.lounge.ai/p/89d25f16-097c-4eed-a8d5-64c054c2b652,2026-12-28,1,1,1,0,0.0029,0.9728,"testers and feedback | feel, difficulty, and mobile performance",free,
-4b13a82b,Self-hosted attack surface management platform,https://ai.lounge.ai/p/4b13a82b-30e1-4e35-afe3-8d79a1ff30df,2026-12-29,3,3,0,0,0.0265,0.006,,,
-328e1d59,TetraMesh,https://ai.lounge.ai/p/328e1d59-14e9-4046-9729-a71db804147c,2026-12-30,0,1,0,0,0.0039,0.9684,seeking beta tester,,
+id,title,post,launched,comments,upvotes,first_person,concrete,problem,ask,ask_quote,price_quote,free,tools
+ed072a7f,Vellum: private comments pinned to any web page,https://ai.lounge.ai/p/ed072a7f-e1eb-44ec-9f39-762bf9eec705,2026-12-30,1,3,0,1,0.7246,0.1463,,,0,
+c0010c63,Gothelper: one desk for all your Claude Code sessions on Windows,https://ai.lounge.ai/p/c0010c63-3a6b-46bb-b054-62fe8ce0f870,2026-12-30,3,5,0,1,0.923,0.0229,,,0,Claude Code
+f830ae3d,ResearchIQ – Agentic RAG Research Assistant,https://ai.lounge.ai/p/f830ae3d-4295-47e8-aec3-96edafdda206,2026-12-30,0,2,0,0,0.0062,0.017,,,0,LangGraph
+1e7a2f5b,Dystopian Team,https://ai.lounge.ai/p/1e7a2f5b-9364-4bcd-b3a9-e1c1175600fd,2026-12-30,3,4,1,0,0.0042,0.0282,,,0,Claude Code
+51eb47d9,"Héon: a calm, native Mac browser where you write your own extensions with Claude",https://ai.lounge.ai/p/51eb47d9-4345-4425-8f63-c52d67ac761d,2026-12-30,5,5,1,0,0.04,0.0508,,,0,Claude
+cc320874,Appwalk: let AI walk your app and find the bugs before your users do,https://ai.lounge.ai/p/cc320874-0c26-4d30-b245-9cf5c6a7f21a,2026-12-30,4,6,0,1,0.1722,0.0209,,,0,"Claude, ChatGPT"
+d4ce3542,C4MP,https://ai.lounge.ai/p/d4ce3542-03c4-4ab0-878d-4a5cdd551930,2026-12-30,1,4,0,0,0.0082,0.0081,,,0,"Claude Code, Codex, Cursor"
+8f0318da,XTOV Automation Workflow Architect,https://ai.lounge.ai/p/8f0318da-8a8e-48e6-bd43-1d9b89a86165,2026-12-30,2,2,1,0,0.0383,0.0552,,,0,n8n
+3c5934ff,Deskfile,https://ai.lounge.ai/p/3c5934ff-7160-4799-beb7-d25092effe48,2026-12-30,2,2,0,0,0.0095,0.0175,,free,1,Claude
+410c35c5,vilu,https://ai.lounge.ai/p/410c35c5-b01e-464b-a5a2-d1d86caa892e,2026-12-29,1,4,1,0,0.0131,0.0284,,,0,"Claude Code, Codex, OpenCode"
+f6ba2433,Hack Shield: an open model that stops AI agents from obeying hidden instructions,https://ai.lounge.ai/p/f6ba2433-aa43-4872-b0f9-bcd72a171f81,2026-12-29,4,4,1,0,0.6788,0.0365,,,0,
+cbd6beb7,Dory lets you edit the SQL behind an AI-generated chart,https://ai.lounge.ai/p/cbd6beb7-5677-49e9-ac79-fe3b6cbc9445,2026-12-29,1,2,1,1,0.0519,0.0224,,,0,
+366007fe,"Caprock: Claude Code, Codex and other coding agents in one window",https://ai.lounge.ai/p/366007fe-9915-4289-8949-5e76eb676259,2026-12-29,7,2,1,0,0.7534,0.0224,,free,1,"Claude Code, Codex, OpenCode, Gemini"
+56a0fb0b,Blob: a slime mold simulation that runs in your browser,https://ai.lounge.ai/p/56a0fb0b-2e62-4120-bdcf-954ee02c80dc,2026-12-29,1,1,0,0,0.0027,0.0198,,,0,
+016b8fa4,Desktop Buddy: a little AI character that lives on your Windows desktop,https://ai.lounge.ai/p/016b8fa4-3925-4dc6-8dff-10c274c4b80d,2026-12-29,1,4,0,0,0.0019,0.0298,,,0,Qwen
+79828393,Justitia Tribunal v1.0.1 — Adversarial Multi-Agent Review Courtroom,https://ai.lounge.ai/p/79828393-9f93-4077-9555-affc8fca993e,2026-12-29,2,4,0,0,0.4578,0.0493,,open-source | MIT,0,Antigravity
+b5ff060e,Recordo: an ADHD planner you can use from ChatGPT or Claude,https://ai.lounge.ai/p/b5ff060e-4bfc-4daa-8c7f-1ea9961b95ca,2026-12-29,1,3,1,0,0.8027,0.8254,feedback from people who live in those tools,,0,"Claude, ChatGPT"
+10bc0f5d,Anonymous V2 (Open Source - We Are LEGION),https://ai.lounge.ai/p/10bc0f5d-1525-4c94-b7a7-f8de31402196,2026-12-29,1,3,0,0,0.0061,0.0239,,free-agency,0,
+5e22e17b,MachinePass: find public university lab machines and their published rates,https://ai.lounge.ai/p/5e22e17b-21f9-4db1-bc99-ea95bb4552e1,2026-12-29,1,2,0,1,0.0024,0.047,,free,1,
+a855ec35,"Arch Task Manager: Windows Task Manager, rebuilt for Linux",https://ai.lounge.ai/p/a855ec35-b8fd-4457-b13c-0e76e0315202,2026-12-28,1,5,1,0,0.8003,0.0227,,free,1,Claude Code
+89db4958,CONECTA CITY 3D,https://ai.lounge.ai/p/89db4958-5cfb-4451-b5c2-6be879f40327,2026-12-28,2,3,0,0,0.0045,0.0474,,,1,
+76ab7565,Noventra Apps: six iPhone and iPad apps by one developer,https://ai.lounge.ai/p/76ab7565-bce3-4aca-9cd4-7a5ebe65f6a7,2026-12-28,2,2,1,1,0.0013,0.0384,,free to download | six,1,
+3059cace,Code Assist,https://ai.lounge.ai/p/3059cace-181f-46df-b95c-4dfc9c832431,2026-12-28,2,5,0,0,0.0101,0.0133,,,0,
+9b009c9c,DoomTerminal,https://ai.lounge.ai/p/9b009c9c-abcb-49f3-b59b-02fcf6610870,2026-12-28,1,1,0,1,0.0019,0.0451,,,0,
+b092c7ff,Agent Egress Gateway,https://ai.lounge.ai/p/b092c7ff-df3f-40d6-8a95-e284ed92cf1d,2026-12-28,1,4,1,0,0.4005,0.0125,,,0,
+361e1fda,"Bubbles: context you save once, for every AI app and your terminal",https://ai.lounge.ai/p/361e1fda-fde6-4675-bb82-6effe674249a,2026-12-28,2,2,1,0,0.0091,0.011,,,0,"Claude, ChatGPT, Cursor, Gemini, Grok, Perplexity"
+2310195a,"LLMs, why so emotional? Emotion vectors in Llama 3.1 8B, word by word",https://ai.lounge.ai/p/2310195a-0cdf-44b6-b7b2-b3cfe2911b88,2026-12-30,0,4,0,1,0.092,0.0105,,,0,Llama
+456fe2a2,Consciousness & AI — Masashi Awata’s Research Portfolio,https://ai.lounge.ai/p/456fe2a2-1c4d-4427-9dd9-b629450e73fe,2026-12-30,2,2,1,0,0.2006,0.0499,Try Yokeru Watashi | Use your mouse to | Keep the Self,,0,
+37493317,Vireo is my free AI speech coach,https://ai.lounge.ai/p/37493317-6b93-4e7f-a59d-5ce29fb37ee4,2026-12-29,1,1,1,0,0.7417,0.0532,,free,1,
+a6c6f9ff,ReportAI — Local AI for government reports and action plans,https://ai.lounge.ai/p/a6c6f9ff-3ada-44b9-bd57-7a56457b8aed,2026-12-29,2,4,1,1,0.7482,0.0297,,,0,
+9ce79b35,Galaxy Movies,https://ai.lounge.ai/p/9ce79b35-68c0-4838-9089-b1ed21ddc518,2026-12-28,2,4,1,0,0.7415,0.0212,,free,1,
+e619d858,Superintelligence 1,https://ai.lounge.ai/p/e619d858-ef0e-4b70-82bf-ed7db7ffd56a,2026-12-28,2,3,0,0,0.0023,0.0213,,,0,
+dcfa34db,SlopRadar: an AI text detector that marks every word and states its error rate,https://ai.lounge.ai/p/dcfa34db-645b-4e8e-8197-08ccf6897dec,2026-12-28,4,1,1,0,0.3613,0.0375,,,0,
+0cb01455,CV Builder ATS,https://ai.lounge.ai/p/0cb01455-e0af-459e-b740-4b08f56af080,2026-12-30,0,2,0,0,0.4342,0.9491,honest UX and ATS-scoring feedback,,0,
+e67e515e,dmSH,https://ai.lounge.ai/p/e67e515e-3690-45bd-a522-c48824c92ffa,2026-12-29,1,2,0,0,0.0023,0.0404,,,0,
+b69a8ac0,OVT Enterprise AI Workflow Execution Assurance Framework and Decision Engine,https://ai.lounge.ai/p/b69a8ac0-61c1-4ec6-b50b-93da9aaa5367,2026-12-29,2,2,0,0,0.0402,0.0056,,,0,
+f35e501f,Bitvault,https://ai.lounge.ai/p/f35e501f-62cb-4b4a-b8a2-f4c28dd22fb4,2026-12-29,1,3,0,1,0.0032,0.0145,,,0,
+652c6255,Linkguard,https://ai.lounge.ai/p/652c6255-c72c-406c-bf5c-db3c70d170dd,2026-12-28,2,2,1,1,0.8224,0.0448,,,0,
+514074ab,Github contribution tracker,https://ai.lounge.ai/p/514074ab-6b17-435e-b9b6-9cdec29f1960,2026-12-28,1,3,0,0,0.1508,0.0185,,,0,
+8e5d195d,SmartMasterOFai,https://ai.lounge.ai/p/8e5d195d-3e51-46ed-bb35-85257906720e,2026-12-30,0,2,0,1,0.0019,0.0372,,,0,
+b302d92b,EtherLark,https://ai.lounge.ai/p/b302d92b-85dd-49a1-9ab2-62d50d823ee2,2026-12-30,2,2,1,0,0.0111,0.0245,,,0,Claude Code
+a1302bca,multimodal-lost-person-search,https://ai.lounge.ai/p/a1302bca-f307-43cf-bd87-0df129781b2f,2026-12-29,2,2,1,0,0.0028,0.0914,,,0,
+9650c51d,n8n-mcp-docker-fixes: Production Fixes for MCP 2026-07-28,https://ai.lounge.ai/p/9650c51d-2777-4827-9140-1725960fa605,2026-12-29,2,4,0,0,0.5801,0.0276,,,0,n8n
+02e026c6,Dakrunner,https://ai.lounge.ai/p/02e026c6-b8e9-4106-a3f0-d03a8cf2b382,2026-12-29,4,3,1,0,0.538,0.041,,,0,
+d9cef6f8,Dashtxtastic: turn your AI agent's markdown into a dashboard you can share,https://ai.lounge.ai/p/d9cef6f8-bc9b-4340-b506-bd6c58d9b7b3,2026-12-29,5,3,1,0,0.7538,0.0288,,,0,Claude Code
+d044a40e,"ConteXtube & Context Cloud Studio: One World, Many Forms",https://ai.lounge.ai/p/d044a40e-5b4b-450e-9100-be519bd8590d,2026-12-28,3,4,0,0,0.0614,0.0335,,,0,
+02029e67,whirl: a radial file converter for Linux desktops,https://ai.lounge.ai/p/02029e67-5cc8-4adc-85fe-e3e9fa0ff955,2026-12-30,1,3,0,1,0.0039,0.0251,,,0,
+17a6a6d4,BCG-Financial-Analysis,https://ai.lounge.ai/p/17a6a6d4-8254-4189-b5e2-d7fb6da97af5,2026-12-30,0,1,0,0,0.002,0.0181,,,0,
+1ec3adb5,Combat AI for VCMI - open Heroes of Might and Magic 3,https://ai.lounge.ai/p/1ec3adb5-d407-4bea-be58-8a9bc4b664ce,2026-12-30,0,3,0,0,0.0352,0.0169,,,0,
+fbb2a36b,KALIDDA AI,https://ai.lounge.ai/p/fbb2a36b-e7a1-462d-9872-7e6569debce1,2026-12-30,2,4,0,0,0.0314,0.0229,,,0,
+a389fb40,"Reelflex: paste your website address, get a finished video ad",https://ai.lounge.ai/p/a389fb40-e814-4c8a-9bee-d32e4bf57752,2026-12-30,1,2,1,0,0.0083,0.0275,,first ad is free,1,
+2e6e49c4,"multiplayer prop-hunt game developed by DevBhoomi Games, with online and offline",https://ai.lounge.ai/p/2e6e49c4-a1c9-4604-b408-ea7b8700260f,2026-12-29,1,1,0,0,0.0023,0.0288,,,0,
+fdd08bd4,My Sam,https://ai.lounge.ai/p/fdd08bd4-a57d-449b-97bd-71b0b56046a6,2026-12-29,2,1,0,0,0.0073,0.0164,,,0,
+cfc83651,Branchbox,https://ai.lounge.ai/p/cfc83651-8f33-412e-9482-eb295dffb45b,2026-12-29,1,1,1,0,0.0035,0.9726,share feedback | beta testers | try it,,0,
+f92ac480,The City of Darkness,https://ai.lounge.ai/p/f92ac480-bb0e-40a1-ac0a-9cade069477a,2026-12-29,3,3,1,0,0.0137,0.7471,lend spare CPU or GPU power | inviting people,,0,
+df18b236,Gentleman's Global Business System Demo,https://ai.lounge.ai/p/df18b236-a897-48e8-9e94-4811eb1f0507,2026-12-29,2,2,0,0,0.0036,0.8721,tell me what is unclear or missing before a real business would agree to a small paid pilot | Try the live sample demo,,0,
+088b688b,ZoneIA: the French-language directory of AI tools,https://ai.lounge.ai/p/088b688b-5dce-430f-9cc2-f627cdecfbce,2026-12-28,2,2,1,1,0.0053,0.0635,,,0,
+89d25f16,Denkmal TD2,https://ai.lounge.ai/p/89d25f16-097c-4eed-a8d5-64c054c2b652,2026-12-28,1,1,1,0,0.0028,0.9692,"testers and feedback | feel, difficulty, and mobile performance",free,1,
+4b13a82b,Self-hosted attack surface management platform,https://ai.lounge.ai/p/4b13a82b-30e1-4e35-afe3-8d79a1ff30df,2026-12-29,3,3,0,0,0.0217,0.0063,,,0,
+328e1d59,TetraMesh,https://ai.lounge.ai/p/328e1d59-14e9-4046-9729-a71db804147c,2026-12-30,0,1,0,0,0.004,0.9679,beta tester,,0,

@@ -26,14 +26,13 @@ def main() -> None:
     rows = []
     for i, m in meta.items():
         a = res[i]
-        price = [] if i in manual["not_a_price"] else a["price"]
         rows.append({
             "id": i, "title": m["title"], "post": m["post"], "launched": m["launched"],
             "comments": m["comments"], "upvotes": m["upvotes"],
             "first_person": int(i in manual["labels"]["first_person"]),
             "concrete": int(i in manual["labels"]["concrete"]),
             "problem": a["problem"], "ask": a["ask_yes"],
-            "ask_quote": " | ".join(a["ask"]), "price_quote": " | ".join(price),
+            "ask_quote": " | ".join(a["ask"]), "price_quote": " | ".join(a["price"]), "free": int(i in manual["free"]),
             "tools": ", ".join(manual["tools"].get(i, [])),
         })
     with (HERE / "results" / "launches.csv").open("w", newline="") as f:
@@ -49,7 +48,7 @@ def main() -> None:
         yes = [r for r in rows if r[name] >= YES]
         no = [r for r in rows if r[name] <= NO]
         print(f"| {name} | {len(yes)} | {avg([r['comments'] for r in yes])} | {avg([r['comments'] for r in no])} |")
-    print(f"\nlaunches with a price: {sum(bool(r['price_quote']) for r in rows)}")
+    print(f"\nlaunches with a price quote from the model: {sum(bool(r['price_quote']) for r in rows)}; saying free, checked by hand: {sum(r['free'] for r in rows)}")
     tools = {i: set(t) for i, t in manual["tools"].items()}
     count = Counter(t for s in tools.values() for t in s)
     print(f"AI tools named: {len(count)}; launches per tool: {dict(count.most_common())}")

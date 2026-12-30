@@ -1,60 +1,60 @@
-{"id": "ed072a7f", "concrete": 0.2015, "first_person": 0.0045, "problem": 0.7246, "ai": [], "ask": [], "ask_yes": 0.171, "numbers": [], "price": [], "result": []}
-{"id": "1e7a2f5b", "ai": ["Claude code"], "ask": [], "ask_yes": 0.0284, "numbers": [], "price": [], "result": [], "concrete": 0.0098, "first_person": 0.0385, "problem": 0.004}
-{"id": "cc320874", "concrete": 0.0338, "first_person": 0.0037, "problem": 0.2025, "ai": ["Claude", "ChatGPT", "Appwalk"], "ask": [], "ask_yes": 0.0195, "numbers": ["31"], "price": [], "result": []}
-{"id": "c0010c63", "concrete": 0.5048, "first_person": 0.0028, "problem": 0.9272, "ai": ["Claude Code", "Claude Code", "Gothelper", "Windows"], "ask": [], "ask_yes": 0.0246, "numbers": ["five", "an hour", "two", "sessions", "easy", "one"], "price": [], "result": []}
-{"id": "f830ae3d", "concrete": 0.0052, "first_person": 0.0019, "problem": 0.0055, "ai": ["LangGraph"], "ask": [], "ask_yes": 0.0179, "numbers": [], "price": [], "result": []}
-{"id": "51eb47d9", "concrete": 0.0168, "first_person": 0.9252, "problem": 0.045, "ai": ["Claude", "Claude", "Claude", "Claude", "Arc", "Héon", "Héon", "AI"], "ask": [], "ask_yes": 0.0503, "numbers": ["MCP", "André"], "price": [], "result": []}
-{"id": "d4ce3542", "concrete": 0.0147, "first_person": 0.0029, "problem": 0.0109, "ai": ["Claude Code", "Cursor", "Codex", "MCP"], "ask": [], "ask_yes": 0.008, "numbers": [], "price": [], "result": []}
-{"id": "8f0318da", "concrete": 0.0152, "first_person": 0.5268, "problem": 0.0324, "ai": ["Agensi", "n8n", "Zapier", "Make"], "ask": [], "ask_yes": 0.0531, "numbers": ["v0.1.0"], "price": [], "result": []}
-{"id": "3c5934ff", "concrete": 0.0265, "first_person": 0.0024, "problem": 0.0118, "ai": ["Claude", "MIT"], "ask": [], "ask_yes": 0.0191, "numbers": [], "price": ["free"], "result": []}
-{"id": "410c35c5", "concrete": 0.0424, "first_person": 0.9854, "problem": 0.013, "ai": ["Claude Code", "Codex", "OpenCode"], "ask": [], "ask_yes": 0.0225, "numbers": ["Lin", "One"], "price": [], "result": []}
-{"id": "366007fe", "concrete": 0.0705, "first_person": 0.9164, "problem": 0.7576, "ai": ["Claude Code", "Claude Code", "Codex", "Codex", "OpenCode", "Gemini CLI", "Claude and Codex", "Caprock", "Caprock"], "ask": [], "ask_yes": 0.0206, "numbers": ["several", "much of each", "c"], "price": ["free"], "result": []}
-{"id": "cbd6beb7", "concrete": 0.4164, "first_person": 0.203, "problem": 0.0536, "ai": [], "ask": [], "ask_yes": 0.0203, "numbers": ["six hours"], "price": [], "result": []}
-{"id": "f6ba2433", "concrete": 0.0155, "first_person": 0.9644, "problem": 0.6088, "ai": [], "ask": [], "ask_yes": 0.0366, "numbers": ["223", "351"], "price": [], "result": ["223"]}
-{"id": "56a0fb0b", "concrete": 0.121, "first_person": 0.0054, "problem": 0.0026, "ai": ["WebGL2", "GPU", "browser"], "ask": [], "ask_yes": 0.021, "numbers": ["up to 4 million agents", "1 million"], "price": [], "result": []}
-{"id": "016b8fa4", "concrete": 0.0464, "first_person": 0.0023, "problem": 0.0019, "ai": ["Qwen3 4B", "Zuzu"], "ask": [], "ask_yes": 0.03, "numbers": ["4B"], "price": ["free"], "result": []}
-{"id": "79828393", "concrete": 0.039, "first_person": 0.0141, "problem": 0.5082, "ai": ["Google Antigravity"], "ask": [], "ask_yes": 0.053, "numbers": [".0.1", "v1.0.1"], "price": ["open-source", "MIT"], "result": []}
-{"id": "b5ff060e", "concrete": 0.0066, "first_person": 0.9468, "problem": 0.7687, "ai": ["ChatGPT", "ChatGPT", "Claude", "Claude", "MCP", "Recordo", "AI"], "ask": ["feedback from people who live in those tools"], "ask_yes": 0.8337, "numbers": [], "price": [], "result": []}
-{"id": "10bc0f5d", "concrete": 0.0084, "first_person": 0.005, "problem": 0.009, "ai": [], "ask": [], "ask_yes": 0.0273, "numbers": ["OneNess"], "price": [], "result": []}
-{"id": "5e22e17b", "concrete": 0.8136, "first_person": 0.002, "problem": 0.0026, "ai": [], "ask": [], "ask_yes": 0.0468, "numbers": ["8,270", "16,384", "353"], "price": ["free"], "result": []}
-{"id": "a855ec35", "concrete": 0.0283, "first_person": 0.849, "problem": 0.7816, "ai": ["Claude Code", "Linux", "Windows", "MIT"], "ask": [], "ask_yes": 0.0241, "numbers": ["MIT", "Linux", "free"], "price": ["free"], "result": []}
-{"id": "89db4958", "concrete": 0.0191, "first_person": 0.0235, "problem": 0.0039, "ai": [], "ask": [], "ask_yes": 0.0472, "numbers": ["3D", "CONECTA"], "price": ["free"], "result": []}
-{"id": "76ab7565", "concrete": 0.8232, "first_person": 0.3151, "problem": 0.0012, "ai": [], "ask": [], "ask_yes": 0.0364, "numbers": ["six", "Six", "one developer"], "price": ["free to download", "six"], "result": []}
-{"id": "3059cace", "concrete": 0.0045, "first_person": 0.0021, "problem": 0.0093, "ai": ["JavaScript", "TypeScript", "AI coding agents"], "ask": [], "ask_yes": 0.0125, "numbers": [], "price": [], "result": []}
-{"id": "9b009c9c", "concrete": 0.2182, "first_person": 0.0022, "problem": 0.0017, "ai": ["OpenBB", "DoomBot", "AI agent"], "ask": [], "ask_yes": 0.0438, "numbers": ["1,100", "Six"], "price": [], "result": []}
-{"id": "361e1fda", "concrete": 0.0665, "first_person": 0.2078, "problem": 0.0083, "ai": ["ChatGPT", "Claude", "Grok", "Gemini", "Cursor", "Perplexity"], "ask": [], "ask_yes": 0.0109, "numbers": ["20+ more"], "price": [], "result": []}
-{"id": "b092c7ff", "concrete": 0.0141, "first_person": 0.9437, "problem": 0.3502, "ai": [], "ask": [], "ask_yes": 0.0126, "numbers": [], "price": [], "result": []}
-{"id": "2310195a", "concrete": 0.0838, "first_person": 0.0035, "problem": 0.0777, "ai": ["Llama 3.1", "Llama 3.1 8B", "LLMs"], "ask": [], "ask_yes": 0.0119, "numbers": ["8B", "14"], "price": [], "result": ["precomputed"]}
-{"id": "37493317", "concrete": 0.0101, "first_person": 0.0106, "problem": 0.741, "ai": [], "ask": [], "ask_yes": 0.0536, "numbers": [], "price": ["free"], "result": ["compare the two", "your own answer", "a map of your story", "tighter"]}
-{"id": "456fe2a2", "concrete": 0.0072, "first_person": 0.9303, "problem": 0.2058, "ai": [], "ask": ["Try Yokeru Watashi", "Use your mouse to dodge the noi", "Keep the Self"], "ask_yes": 0.0499, "numbers": ["60-second", "9,240"], "price": [], "result": ["9,240 LLM responses"]}
-{"id": "a6c6f9ff", "concrete": 0.1052, "first_person": 0.9643, "problem": 0.7452, "ai": ["a local language model", "ReportAI", "Local AI"], "ask": [], "ask_yes": 0.0338, "numbers": ["three-month"], "price": [], "result": []}
-{"id": "9ce79b35", "concrete": 0.0159, "first_person": 0.9319, "problem": 0.7615, "ai": [], "ask": [], "ask_yes": 0.0221, "numbers": ["five"], "price": ["free"], "result": []}
-{"id": "e619d858", "concrete": 0.0032, "first_person": 0.0032, "problem": 0.0023, "ai": [], "ask": [], "ask_yes": 0.02, "numbers": ["1"], "price": [], "result": []}
-{"id": "dcfa34db", "concrete": 0.0097, "first_person": 0.9423, "problem": 0.3737, "ai": [], "ask": [], "ask_yes": 0.0347, "numbers": ["100", "0%"], "price": [], "result": ["0%", "100", "chance"]}
-{"id": "e67e515e", "concrete": 0.005, "first_person": 0.0044, "problem": 0.0021, "ai": [], "ask": [], "ask_yes": 0.036, "numbers": [], "price": [], "result": []}
-{"id": "0cb01455", "concrete": 0.005, "first_person": 0.0074, "problem": 0.4246, "ai": ["Firebase Cloud Functions"], "ask": ["honest UX and ATS-scoring feedback"], "ask_yes": 0.9531, "numbers": [], "price": [], "result": []}
-{"id": "f35e501f", "concrete": 0.1906, "first_person": 0.0026, "problem": 0.003, "ai": [], "ask": [], "ask_yes": 0.0141, "numbers": ["$100,000", "80%", "0.1%"], "price": [], "result": []}
-{"id": "b69a8ac0", "concrete": 0.0037, "first_person": 0.0022, "problem": 0.034, "ai": [], "ask": [], "ask_yes": 0.0071, "numbers": ["Fortune 1000"], "price": [], "result": []}
-{"id": "514074ab", "concrete": 0.0037, "first_person": 0.002, "problem": 0.1126, "ai": [], "ask": [], "ask_yes": 0.0214, "numbers": [], "price": [], "result": []}
-{"id": "652c6255", "concrete": 0.0269, "first_person": 0.9323, "problem": 0.8635, "ai": [], "ask": [], "ask_yes": 0.0418, "numbers": ["Python"], "price": [], "result": []}
-{"id": "b302d92b", "concrete": 0.0449, "first_person": 0.0174, "problem": 0.0097, "ai": ["Claude Code", "Microscope"], "ask": [], "ask_yes": 0.0251, "numbers": ["Swiss"], "price": [], "result": []}
-{"id": "8e5d195d", "concrete": 0.8122, "first_person": 0.0022, "problem": 0.0018, "ai": [], "ask": [], "ask_yes": 0.0348, "numbers": ["610"], "price": [], "result": []}
-{"id": "a1302bca", "concrete": 0.0068, "first_person": 0.1513, "problem": 0.0029, "ai": [], "ask": [], "ask_yes": 0.0744, "numbers": [], "price": [], "result": []}
-{"id": "9650c51d", "concrete": 0.6531, "first_person": 0.0027, "problem": 0.5826, "ai": [], "ask": [], "ask_yes": 0.0266, "numbers": ["32022"], "price": [], "result": []}
-{"id": "02e026c6", "concrete": 0.0041, "first_person": 0.6443, "problem": 0.5266, "ai": [], "ask": [], "ask_yes": 0.0397, "numbers": ["two", "Most"], "price": [], "result": []}
-{"id": "d9cef6f8", "concrete": 0.0118, "first_person": 0.9638, "problem": 0.7905, "ai": ["Claude Code", "Claude Code", "GitHub", "Dashtxtastic"], "ask": [], "ask_yes": 0.0261, "numbers": [], "price": [], "result": []}
-{"id": "d044a40e", "concrete": 0.0105, "first_person": 0.0039, "problem": 0.051, "ai": [], "ask": [], "ask_yes": 0.0355, "numbers": [], "price": [], "result": []}
-{"id": "02029e67", "concrete": 0.7928, "first_person": 0.0014, "problem": 0.0034, "ai": [], "ask": [], "ask_yes": 0.0249, "numbers": ["40+"], "price": [], "result": []}
-{"id": "17a6a6d4", "concrete": 0.0031, "first_person": 0.0022, "problem": 0.0022, "ai": [], "ask": [], "ask_yes": 0.0176, "numbers": ["Python"], "price": [], "result": []}
-{"id": "1ec3adb5", "concrete": 0.0036, "first_person": 0.0021, "problem": 0.0408, "ai": [], "ask": [], "ask_yes": 0.0151, "numbers": ["3"], "price": [], "result": []}
-{"id": "a389fb40", "concrete": 0.0074, "first_person": 0.8578, "problem": 0.0098, "ai": [], "ask": [], "ask_yes": 0.0285, "numbers": [], "price": ["first ad is free"], "result": []}
-{"id": "fbb2a36b", "concrete": 0.003, "first_person": 0.0026, "problem": 0.0379, "ai": [], "ask": [], "ask_yes": 0.0225, "numbers": ["Kalidda"], "price": [], "result": []}
-{"id": "2e6e49c4", "concrete": 0.0208, "first_person": 0.0044, "problem": 0.0026, "ai": [], "ask": [], "ask_yes": 0.0274, "numbers": ["India", "Unity"], "price": [], "result": []}
-{"id": "fdd08bd4", "concrete": 0.0057, "first_person": 0.0669, "problem": 0.0062, "ai": [], "ask": [], "ask_yes": 0.0154, "numbers": ["Sam"], "price": [], "result": []}
-{"id": "cfc83651", "concrete": 0.0042, "first_person": 0.0305, "problem": 0.003, "ai": [], "ask": ["share feedback", "beta testers", "try it"], "ask_yes": 0.97, "numbers": ["beta"], "price": [], "result": []}
-{"id": "f92ac480", "concrete": 0.0166, "first_person": 0.1613, "problem": 0.0137, "ai": ["WebGPU", "Unreal Engine", "Folding@home", "CPU"], "ask": ["lend spare CPU or GPU power", "inviting people"], "ask_yes": 0.7246, "numbers": ["1989"], "price": [], "result": []}
-{"id": "088b688b", "concrete": 0.8259, "first_person": 0.1018, "problem": 0.0045, "ai": [], "ask": [], "ask_yes": 0.0591, "numbers": ["500+"], "price": [], "result": []}
-{"id": "df18b236", "concrete": 0.0383, "first_person": 0.0024, "problem": 0.0039, "ai": [], "ask": ["tell me what is unclear or missing before a real business would agree to a small paid pilot.", "Try the live sample demo"], "ask_yes": 0.8574, "numbers": [], "price": [], "result": []}
-{"id": "89d25f16", "concrete": 0.0327, "first_person": 0.4901, "problem": 0.0029, "ai": [], "ask": ["testers and feedback", "feel, difficulty, and mobile performance"], "ask_yes": 0.9728, "numbers": [], "price": ["free"], "result": []}
-{"id": "4b13a82b", "concrete": 0.0043, "first_person": 0.0019, "problem": 0.0265, "ai": [], "ask": [], "ask_yes": 0.006, "numbers": ["Itopsy"], "price": [], "result": []}
-{"id": "328e1d59", "concrete": 0.0053, "first_person": 0.0016, "problem": 0.0039, "ai": [], "ask": ["seeking beta tester"], "ask_yes": 0.9684, "numbers": [], "price": [], "result": []}
+{"id": "d4ce3542", "concrete": 0.0142, "first_person": 0.0028, "problem": 0.0082, "ask_yes": 0.0081, "ai": ["Claude Code", "Cursor", "Codex", "MCP"], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "016b8fa4", "concrete": 0.0496, "first_person": 0.0024, "problem": 0.0019, "ask_yes": 0.0298, "ai": ["Qwen3 4B", "Zuzu"], "ask": [], "numbers": ["4B"], "price": [], "result": []}
+{"id": "51eb47d9", "concrete": 0.0157, "first_person": 0.9351, "problem": 0.04, "ask_yes": 0.0508, "ai": ["Claude", "Claude", "Claude", "Claude", "Arc", "Héon", "Héon", "AI"], "ask": [], "numbers": ["Héon", "MCP", "André"], "price": [], "result": []}
+{"id": "c0010c63", "concrete": 0.5438, "first_person": 0.0025, "problem": 0.923, "ask_yes": 0.0229, "ai": ["Claude Code", "Claude Code", "Gothelper", "Windows"], "ask": [], "numbers": ["five", "an hour", "sessions", "two", "easy", "one"], "price": [], "result": []}
+{"id": "cc320874", "concrete": 0.0372, "first_person": 0.0036, "problem": 0.1722, "ask_yes": 0.0209, "ai": ["Claude", "ChatGPT"], "ask": [], "numbers": ["31"], "price": [], "result": []}
+{"id": "410c35c5", "concrete": 0.0498, "first_person": 0.984, "problem": 0.0131, "ask_yes": 0.0284, "ai": ["Claude Code", "Codex", "OpenCode"], "ask": [], "numbers": ["Lin", "One"], "price": [], "result": []}
+{"id": "5e22e17b", "concrete": 0.8243, "first_person": 0.0019, "problem": 0.0024, "ask_yes": 0.047, "ai": [], "ask": [], "numbers": ["8,270", "16,384", "353"], "price": ["free"], "result": []}
+{"id": "1e7a2f5b", "concrete": 0.0089, "first_person": 0.0409, "problem": 0.0042, "ask_yes": 0.0282, "ai": ["Claude code"], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "ed072a7f", "concrete": 0.2015, "first_person": 0.0045, "problem": 0.7246, "ask_yes": 0.1463, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "366007fe", "concrete": 0.0674, "first_person": 0.9209, "problem": 0.7534, "ask_yes": 0.0224, "ai": ["Claude Code", "Claude Code", "Codex", "Codex", "OpenCode", "Gemini CLI", "Claude and Codex", "Caprock", "Caprock"], "ask": [], "numbers": ["several", "much of each", "c"], "price": ["free"], "result": []}
+{"id": "8f0318da", "concrete": 0.0152, "first_person": 0.5711, "problem": 0.0383, "ask_yes": 0.0552, "ai": ["Agensi", "n8n", "Zapier", "Make"], "ask": [], "numbers": ["v0.1.0"], "price": [], "result": []}
+{"id": "56a0fb0b", "concrete": 0.1265, "first_person": 0.0047, "problem": 0.0027, "ask_yes": 0.0198, "ai": ["WebGL2", "GPU", "browser"], "ask": [], "numbers": ["up to 4 million agents", "1 million"], "price": [], "result": []}
+{"id": "10bc0f5d", "concrete": 0.0081, "first_person": 0.0048, "problem": 0.0061, "ask_yes": 0.0239, "ai": [], "ask": [], "numbers": ["OneNess"], "price": ["free-agency"], "result": []}
+{"id": "f830ae3d", "concrete": 0.0048, "first_person": 0.0018, "problem": 0.0062, "ask_yes": 0.017, "ai": ["LangGraph"], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "cbd6beb7", "concrete": 0.3988, "first_person": 0.2177, "problem": 0.0519, "ask_yes": 0.0224, "ai": [], "ask": [], "numbers": ["six hours"], "price": [], "result": []}
+{"id": "a855ec35", "concrete": 0.0267, "first_person": 0.8583, "problem": 0.8003, "ask_yes": 0.0227, "ai": ["Claude Code", "MIT", "Windows", "I"], "ask": [], "numbers": ["Linux", "MIT", "free"], "price": ["free"], "result": []}
+{"id": "b5ff060e", "concrete": 0.006, "first_person": 0.9461, "problem": 0.8027, "ask_yes": 0.8254, "ai": ["ChatGPT", "ChatGPT", "Claude", "Claude", "MCP", "Recordo", "AI"], "ask": ["feedback from people who live in those tools"], "numbers": [], "price": [], "result": []}
+{"id": "79828393", "concrete": 0.0342, "first_person": 0.0142, "problem": 0.4578, "ask_yes": 0.0493, "ai": ["Google Antigravity"], "ask": [], "numbers": [".0.1", "v1.0.1"], "price": ["open-source", "MIT"], "result": []}
+{"id": "89db4958", "concrete": 0.018, "first_person": 0.0243, "problem": 0.0045, "ask_yes": 0.0474, "ai": [], "ask": [], "numbers": ["3D", "CONECTA"], "price": [], "result": []}
+{"id": "f6ba2433", "concrete": 0.0167, "first_person": 0.9625, "problem": 0.6788, "ask_yes": 0.0365, "ai": [], "ask": [], "numbers": ["223", "351"], "price": [], "result": ["223"]}
+{"id": "76ab7565", "concrete": 0.8365, "first_person": 0.3531, "problem": 0.0013, "ask_yes": 0.0384, "ai": [], "ask": [], "numbers": ["six", "Six", "one developer"], "price": ["free to download", "six"], "result": []}
+{"id": "9b009c9c", "concrete": 0.1973, "first_person": 0.0023, "problem": 0.0019, "ask_yes": 0.0451, "ai": ["DoomBot", "OpenBB", "AI agent", "AI assistant"], "ask": [], "numbers": ["1,100"], "price": [], "result": []}
+{"id": "3059cace", "concrete": 0.0047, "first_person": 0.002, "problem": 0.0101, "ask_yes": 0.0133, "ai": ["JavaScript", "TypeScript", "AI coding"], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "3c5934ff", "concrete": 0.0386, "first_person": 0.0023, "problem": 0.0095, "ask_yes": 0.0175, "ai": ["Claude", "MIT"], "ask": [], "numbers": [], "price": ["free"], "result": []}
+{"id": "b092c7ff", "concrete": 0.0122, "first_person": 0.9431, "problem": 0.4005, "ask_yes": 0.0125, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "361e1fda", "concrete": 0.0716, "first_person": 0.1938, "problem": 0.0091, "ask_yes": 0.011, "ai": ["ChatGPT", "Claude", "Gemini, Grok", "Cursor", "Perplexity"], "ask": [], "numbers": ["20+ more"], "price": [], "result": []}
+{"id": "2310195a", "concrete": 0.0826, "first_person": 0.0038, "problem": 0.092, "ask_yes": 0.0105, "ai": ["Llama 3.1", "Llama 3.1 8B", "LLMs"], "ask": [], "numbers": ["8B", "3.1", "14"], "price": [], "result": ["precomputed"]}
+{"id": "e67e515e", "concrete": 0.0069, "first_person": 0.0043, "problem": 0.0023, "ask_yes": 0.0404, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "a6c6f9ff", "concrete": 0.1051, "first_person": 0.967, "problem": 0.7482, "ask_yes": 0.0297, "ai": ["a local language model", "ReportAI", "Local AI"], "ask": [], "numbers": ["three-month"], "price": [], "result": []}
+{"id": "dcfa34db", "concrete": 0.011, "first_person": 0.9454, "problem": 0.3613, "ask_yes": 0.0375, "ai": [], "ask": [], "numbers": ["100", "0%"], "price": [], "result": ["0%", "100", "chance"]}
+{"id": "37493317", "concrete": 0.0097, "first_person": 0.0098, "problem": 0.7417, "ask_yes": 0.0532, "ai": [], "ask": [], "numbers": [], "price": ["free"], "result": ["compare the two", "a map of your story", "your own answer", "tighter"]}
+{"id": "0cb01455", "concrete": 0.0051, "first_person": 0.0073, "problem": 0.4342, "ask_yes": 0.9491, "ai": ["Firebase Cloud Functions"], "ask": ["honest UX and ATS-scoring feedback"], "numbers": [], "price": [], "result": []}
+{"id": "456fe2a2", "concrete": 0.0063, "first_person": 0.9356, "problem": 0.2006, "ask_yes": 0.0499, "ai": [], "ask": ["Try Yokeru Watashi", "Use your mouse to", "Keep the Self"], "numbers": ["60-second", "9,240"], "price": [], "result": ["9,240 LLM responses"]}
+{"id": "9ce79b35", "concrete": 0.0183, "first_person": 0.937, "problem": 0.7415, "ask_yes": 0.0212, "ai": [], "ask": [], "numbers": ["five"], "price": ["free"], "result": []}
+{"id": "8e5d195d", "concrete": 0.8091, "first_person": 0.002, "problem": 0.0019, "ask_yes": 0.0372, "ai": [], "ask": [], "numbers": ["610"], "price": [], "result": []}
+{"id": "e619d858", "concrete": 0.003, "first_person": 0.0027, "problem": 0.0023, "ask_yes": 0.0213, "ai": [], "ask": [], "numbers": ["1"], "price": [], "result": []}
+{"id": "f35e501f", "concrete": 0.1903, "first_person": 0.0023, "problem": 0.0032, "ask_yes": 0.0145, "ai": [], "ask": [], "numbers": ["$100,000", "80%", "0.1%"], "price": [], "result": []}
+{"id": "652c6255", "concrete": 0.0223, "first_person": 0.9294, "problem": 0.8224, "ask_yes": 0.0448, "ai": [], "ask": [], "numbers": ["Python"], "price": [], "result": []}
+{"id": "514074ab", "concrete": 0.0039, "first_person": 0.002, "problem": 0.1508, "ask_yes": 0.0185, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "b302d92b", "concrete": 0.046, "first_person": 0.0158, "problem": 0.0111, "ask_yes": 0.0245, "ai": ["Claude Code", "Microscope"], "ask": [], "numbers": ["Swiss"], "price": [], "result": []}
+{"id": "a1302bca", "concrete": 0.0069, "first_person": 0.1694, "problem": 0.0028, "ask_yes": 0.0914, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "b69a8ac0", "concrete": 0.004, "first_person": 0.0021, "problem": 0.0402, "ask_yes": 0.0056, "ai": [], "ask": [], "numbers": ["Fortune 1000"], "price": [], "result": []}
+{"id": "02e026c6", "concrete": 0.0042, "first_person": 0.7296, "problem": 0.538, "ask_yes": 0.041, "ai": [], "ask": [], "numbers": ["two", "Most"], "price": [], "result": []}
+{"id": "9650c51d", "concrete": 0.6438, "first_person": 0.003, "problem": 0.5801, "ask_yes": 0.0276, "ai": [], "ask": [], "numbers": ["32022"], "price": [], "result": []}
+{"id": "d044a40e", "concrete": 0.0102, "first_person": 0.0046, "problem": 0.0614, "ask_yes": 0.0335, "ai": [], "ask": [], "numbers": ["One World"], "price": [], "result": []}
+{"id": "02029e67", "concrete": 0.7997, "first_person": 0.0014, "problem": 0.0039, "ask_yes": 0.0251, "ai": [], "ask": [], "numbers": ["40+"], "price": [], "result": []}
+{"id": "d9cef6f8", "concrete": 0.0117, "first_person": 0.9614, "problem": 0.7538, "ask_yes": 0.0288, "ai": ["Claude Code", "Claude Code", "GitHub", "Dashtxtastic"], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "17a6a6d4", "concrete": 0.0034, "first_person": 0.0023, "problem": 0.002, "ask_yes": 0.0181, "ai": [], "ask": [], "numbers": ["Python"], "price": [], "result": []}
+{"id": "f92ac480", "concrete": 0.0163, "first_person": 0.177, "problem": 0.0137, "ask_yes": 0.7471, "ai": ["WebGPU", "Unreal Engine", "Folding@home", "CPU"], "ask": ["lend spare CPU or GPU power", "inviting people"], "numbers": ["1989"], "price": [], "result": []}
+{"id": "a389fb40", "concrete": 0.0077, "first_person": 0.871, "problem": 0.0083, "ask_yes": 0.0275, "ai": [], "ask": [], "numbers": [], "price": ["first ad is free"], "result": []}
+{"id": "088b688b", "concrete": 0.8296, "first_person": 0.0877, "problem": 0.0053, "ask_yes": 0.0635, "ai": [], "ask": [], "numbers": ["500+"], "price": [], "result": []}
+{"id": "2e6e49c4", "concrete": 0.0242, "first_person": 0.0037, "problem": 0.0023, "ask_yes": 0.0288, "ai": [], "ask": [], "numbers": ["Unity", "India"], "price": [], "result": []}
+{"id": "89d25f16", "concrete": 0.0327, "first_person": 0.4235, "problem": 0.0028, "ask_yes": 0.9692, "ai": [], "ask": ["testers and feedback", "feel, difficulty, and mobile performance"], "numbers": ["alpha"], "price": ["free"], "result": []}
+{"id": "4b13a82b", "concrete": 0.0044, "first_person": 0.0016, "problem": 0.0217, "ask_yes": 0.0063, "ai": [], "ask": [], "numbers": ["Itopsy"], "price": [], "result": []}
+{"id": "fbb2a36b", "concrete": 0.0033, "first_person": 0.0027, "problem": 0.0314, "ask_yes": 0.0229, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}
+{"id": "cfc83651", "concrete": 0.0052, "first_person": 0.0296, "problem": 0.0035, "ask_yes": 0.9726, "ai": [], "ask": ["share feedback", "beta testers", "try it"], "numbers": ["beta"], "price": [], "result": []}
+{"id": "df18b236", "concrete": 0.0407, "first_person": 0.0021, "problem": 0.0036, "ask_yes": 0.8721, "ai": [], "ask": ["tell me what is unclear or missing before a real business would agree to a small paid pilot", "Try the live sample demo"], "numbers": [], "price": [], "result": []}
+{"id": "1ec3adb5", "concrete": 0.0036, "first_person": 0.002, "problem": 0.0352, "ask_yes": 0.0169, "ai": [], "ask": [], "numbers": ["3"], "price": [], "result": []}
+{"id": "328e1d59", "concrete": 0.0057, "first_person": 0.0018, "problem": 0.004, "ask_yes": 0.9679, "ai": [], "ask": ["beta tester"], "numbers": [], "price": [], "result": []}
+{"id": "fdd08bd4", "concrete": 0.0056, "first_person": 0.0616, "problem": 0.0073, "ask_yes": 0.0164, "ai": [], "ask": [], "numbers": [], "price": [], "result": []}

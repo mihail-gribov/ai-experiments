@@ -1,5 +1,5 @@
 {
- "note": "My own reading of every launch. labels: first person and concrete numbers, where the model under-counts (for example 'We built'). not_a_price: launches whose 'price' quote is not the price of the product ('open-source'; a free bundled model). tools: AI tools named by each launch, grouped from Resolver's 'ai' answers and checked against the texts.",
+ "note": "My own reading of every launch. labels: first person and concrete numbers, where the model under-counts (for example 'We built'). free: launches that say the product is free, checked against the texts (the model's price quotes move a little between runs). tools: AI tools named by each launch, grouped from Resolver's 'ai' answers and checked against the texts.",
  "labels": {
   "first_person": [
    "02e026c6",
@@ -120,8 +120,16 @@
    "n8n"
   ]
  },
- "not_a_price": [
-  "79828393",
-  "016b8fa4"
+ "free": [
+  "3c5934ff",
+  "366007fe",
+  "5e22e17b",
+  "a855ec35",
+  "89db4958",
+  "76ab7565",
+  "37493317",
+  "9ce79b35",
+  "a389fb40",
+  "89d25f16"
  ]
 }
