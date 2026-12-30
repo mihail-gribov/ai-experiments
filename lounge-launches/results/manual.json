@@ -1,0 +1,54 @@
+{
+ "note": "My own reading of every card, for the two questions where Decider missed most (first person: 'We built', 'my agents'; concrete numbers). Ids are the first 8 characters of the post id.",
+ "labels": {
+  "first_person": [
+   "02e026c6",
+   "088b688b",
+   "1e7a2f5b",
+   "361e1fda",
+   "366007fe",
+   "37493317",
+   "410c35c5",
+   "456fe2a2",
+   "51eb47d9",
+   "652c6255",
+   "76ab7565",
+   "89d25f16",
+   "8f0318da",
+   "9ce79b35",
+   "a1302bca",
+   "a389fb40",
+   "a6c6f9ff",
+   "a855ec35",
+   "b092c7ff",
+   "b302d92b",
+   "b5ff060e",
+   "cbd6beb7",
+   "cfc83651",
+   "d9cef6f8",
+   "dcfa34db",
+   "f6ba2433",
+   "f92ac480"
+  ],
+  "concrete": [
+   "02029e67",
+   "088b688b",
+   "2310195a",
+   "5e22e17b",
+   "652c6255",
+   "76ab7565",
+   "8e5d195d",
+   "9b009c9c",
+   "a6c6f9ff",
+   "c0010c63",
+   "cbd6beb7",
+   "cc320874",
+   "ed072a7f",
+   "f35e501f"
+  ]
+ },
+ "not_a_price": [
+  "open-source",
+  "free-agency"
+ ]
+}

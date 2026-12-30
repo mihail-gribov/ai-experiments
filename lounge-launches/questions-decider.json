@@ -1,0 +1,14 @@
+{
+  "card": {
+    "problem":      {"type": "noul", "instructions": "Does the text describe a problem or situation the reader has, before or instead of listing features?"},
+    "who":          {"type": "noul", "instructions": "Does the text say who the product is for?", "allow_unsure": true},
+    "concrete":     {"type": "noul", "instructions": "Does the text give a concrete example, number or result (not just adjectives)?"},
+    "first_person": {"type": "noul", "instructions": "Is the text written in the first person by the builder (\"I built\", \"we made\")?"},
+    "hype":         {"type": "noul", "instructions": "Does the text rely on hype words (next-generation, revolutionary, all-in-one, powerful) instead of specifics?"},
+    "what_is_it":   {"type": "noul", "instructions": "Can a reader tell from this text what kind of thing the product is (an app, a library, a model, a skill, a website)?"}
+  },
+  "excerpt": {
+    "ask":   {"type": "noul", "instructions": "Does the builder ask readers for something specific (feedback on a named point, testers, a star)?", "allow_unsure": true},
+    "price": {"type": "noul", "instructions": "Does the text say what it costs or that it is free?", "allow_unsure": true}
+  }
+}
