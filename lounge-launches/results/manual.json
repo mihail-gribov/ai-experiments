@@ -1,5 +1,5 @@
 {
- "note": "My own reading of every card, for the two questions where Decider missed most (first person: 'We built', 'my agents'; concrete numbers). Ids are the first 8 characters of the post id.",
+ "note": "My own reading of every launch. labels: first person and concrete numbers, where the model under-counts (for example 'We built'). not_a_price: launches whose 'price' quote is not the price of the product ('open-source'; a free bundled model). tools: AI tools named by each launch, grouped from Resolver's 'ai' answers and checked against the texts.",
  "labels": {
   "first_person": [
    "02e026c6",
@@ -47,8 +47,81 @@
    "f35e501f"
   ]
  },
+ "tools": {
+  "366007fe": [
+   "Claude Code",
+   "Codex",
+   "OpenCode",
+   "Gemini"
+  ],
+  "410c35c5": [
+   "Claude Code",
+   "Codex",
+   "OpenCode"
+  ],
+  "d4ce3542": [
+   "Claude Code",
+   "Codex",
+   "Cursor"
+  ],
+  "c0010c63": [
+   "Claude Code"
+  ],
+  "1e7a2f5b": [
+   "Claude Code"
+  ],
+  "a855ec35": [
+   "Claude Code"
+  ],
+  "b302d92b": [
+   "Claude Code"
+  ],
+  "d9cef6f8": [
+   "Claude Code"
+  ],
+  "361e1fda": [
+   "Claude",
+   "ChatGPT",
+   "Cursor",
+   "Gemini",
+   "Grok",
+   "Perplexity"
+  ],
+  "b5ff060e": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "cc320874": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "51eb47d9": [
+   "Claude"
+  ],
+  "3c5934ff": [
+   "Claude"
+  ],
+  "79828393": [
+   "Antigravity"
+  ],
+  "016b8fa4": [
+   "Qwen"
+  ],
+  "2310195a": [
+   "Llama"
+  ],
+  "f830ae3d": [
+   "LangGraph"
+  ],
+  "8f0318da": [
+   "n8n"
+  ],
+  "9650c51d": [
+   "n8n"
+  ]
+ },
  "not_a_price": [
-  "open-source",
-  "free-agency"
+  "79828393",
+  "016b8fa4"
  ]
 }

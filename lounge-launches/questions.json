@@ -1,0 +1,43 @@
+{
+ "card": {
+  "problem": {
+   "type": "noul",
+   "instructions": "Does the text describe a problem or situation the reader has, before or instead of listing features?"
+  },
+  "first_person": {
+   "type": "noul",
+   "instructions": "Is the text written in the first person by the builder (\"I built\", \"we made\")?"
+  },
+  "concrete": {
+   "type": "noul",
+   "instructions": "Does the text give a concrete example, number or result (not just adjectives)?"
+  }
+ },
+ "excerpt": {
+  "ask_yes": {
+   "type": "noul",
+   "instructions": "Does the builder ask readers for something specific (feedback on a named point, testers, a star)?",
+   "allow_unsure": true
+  },
+  "ask": {
+   "type": "quote",
+   "instructions": "What does the builder ask readers to do or to give feedback on?"
+  },
+  "price": {
+   "type": "quote",
+   "instructions": "What does the product cost?"
+  },
+  "ai": {
+   "type": "quote",
+   "instructions": "Which AI tools, assistants or models does the product work with or run on?"
+  },
+  "numbers": {
+   "type": "quote",
+   "instructions": "Which numbers does the text give about the product (counts, sizes, limits, speed, prices)? Quote each number with what it counts."
+  },
+  "result": {
+   "type": "quote",
+   "instructions": "What measured result does the builder report (for example an accuracy, a share of cases, a before and after comparison)?"
+  }
+ }
+}

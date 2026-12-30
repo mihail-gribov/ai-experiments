@@ -1,6 +1,0 @@
-{
-  "who":     {"type": "quote", "instructions": "Who is the product for?"},
-  "problem": {"type": "quote", "instructions": "What problem of the reader does the product solve?"},
-  "ask":     {"type": "quote", "instructions": "What does the builder ask readers to do or to give feedback on?"},
-  "price":   {"type": "quote", "instructions": "What does the product cost?"}
-}

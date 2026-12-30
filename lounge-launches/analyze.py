@@ -1,20 +1,18 @@
-"""Relate the answers to comments and upvotes; write results/launches.csv and print the summary table.
+"""Relate the answers to comments, count asks, prices and AI tools; write results/launches.csv.
 
-Input: data/launches.jsonl, results/decider.jsonl, results/resolver.jsonl, results/manual.json.
+Input: data/launches.jsonl, results/resolver.jsonl, results/manual.json.
 """
 import csv
 import json
+from collections import Counter
+from itertools import combinations
 from pathlib import Path
 from statistics import mean, median
 
-from tag import launch_id
+from run import launch_id
 
 HERE = Path(__file__).parent
 YES, NO = 0.7, 0.3
-
-
-def load(name: str) -> dict:
-    return {json.loads(l)["id"]: json.loads(l) for l in (HERE / "results" / name).read_text().splitlines() if l.strip()}
 
 
 def avg(xs: list[int]) -> str:
@@ -23,20 +21,21 @@ def avg(xs: list[int]) -> str:
 
 def main() -> None:
     meta = {launch_id(r): r for r in map(json.loads, (HERE / "data" / "launches.jsonl").read_text().splitlines())}
-    dec, res = load("decider.jsonl"), load("resolver.jsonl")
+    res = {r["id"]: r for r in map(json.loads, (HERE / "results" / "resolver.jsonl").read_text().splitlines())}
     manual = json.loads((HERE / "results" / "manual.json").read_text())
     rows = []
     for i, m in meta.items():
-        r = {"id": i, "title": m["title"], "post": m["post"], "launched": m["launched"],
-             "comments": m["comments"], "upvotes": m["upvotes"]}
-        r.update({f"decider_{k}": v for k, v in dec[i]["answers"].items()})
-        r.update({f"manual_{k}": int(i in ids) for k, ids in manual["labels"].items()})
-        r.update({f"resolver_{k}": v for k, v in res[i].items() if k != "id"})
-        for k in manual.get("not_a_price", []):
-            if r.get("resolver_price") == k:
-                r["resolver_price"] = None
-        rows.append(r)
-
+        a = res[i]
+        price = [] if i in manual["not_a_price"] else a["price"]
+        rows.append({
+            "id": i, "title": m["title"], "post": m["post"], "launched": m["launched"],
+            "comments": m["comments"], "upvotes": m["upvotes"],
+            "first_person": int(i in manual["labels"]["first_person"]),
+            "concrete": int(i in manual["labels"]["concrete"]),
+            "problem": a["problem"], "ask": a["ask_yes"],
+            "ask_quote": " | ".join(a["ask"]), "price_quote": " | ".join(price),
+            "tools": ", ".join(manual["tools"].get(i, [])),
+        })
     with (HERE / "results" / "launches.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
@@ -45,18 +44,17 @@ def main() -> None:
     c = [r["comments"] for r in rows]
     print(f"{len(rows)} launches, {min(r['launched'] for r in rows)} to {max(r['launched'] for r in rows)}")
     print(f"comments: mean {mean(c):.2f}, median {median(c)}, max {max(c)}, zero: {sum(x == 0 for x in c)}\n")
-    print("| feature | source | launches with | comments with | comments without |")
-    print("|---|---|---|---|---|")
-    features = [(k, f"manual_{k}", "manual") for k in manual["labels"]]
-    features += [(k, f"decider_{k}", "Decider") for k in ("problem", "ask", "price") if f"decider_{k}" in rows[0]]
-    for name, col, src in features:
-        yes = [r for r in rows if r[col] >= YES]
-        no = [r for r in rows if r[col] <= NO]
-        print(f"| {name} | {src} | {len(yes)} | {avg([r['comments'] for r in yes])} | {avg([r['comments'] for r in no])} |")
-    print("\n| Resolver question | launches with an answer |")
-    print("|---|---|")
-    for k in [c[9:] for c in rows[0] if c.startswith("resolver_")]:
-        print(f"| {k} | {sum(r[f'resolver_{k}'] is not None for r in rows)} |")
+    print("| feature | launches with | comments with | comments without |\n|---|---|---|---|")
+    for name in ("first_person", "problem", "concrete", "ask"):
+        yes = [r for r in rows if r[name] >= YES]
+        no = [r for r in rows if r[name] <= NO]
+        print(f"| {name} | {len(yes)} | {avg([r['comments'] for r in yes])} | {avg([r['comments'] for r in no])} |")
+    print(f"\nlaunches with a price: {sum(bool(r['price_quote']) for r in rows)}")
+    tools = {i: set(t) for i, t in manual["tools"].items()}
+    count = Counter(t for s in tools.values() for t in s)
+    print(f"AI tools named: {len(count)}; launches per tool: {dict(count.most_common())}")
+    pairs = Counter(p for s in tools.values() for p in combinations(sorted(s), 2))
+    print(f"tools named together: {dict(pairs.most_common())}")
 
 
 if __name__ == "__main__":

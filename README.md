@@ -6,7 +6,7 @@ checked by hand. Source documents written by other people are not copied here; e
 
 | Experiment | Date | What it asks |
 |---|---|---|
-| [lounge-launches](lounge-launches/) | 2026-12-30 | What do 60 AI Lounge launch posts say in the part the feed shows, and does it relate to comments? |
+| [lounge-launches](lounge-launches/) | 2026-12-30 | What 60 AI Lounge launches reveal about how builders present their products |
 
 Most experiments use [Inola](https://inola.ai/?utm_source=github&utm_medium=repo&utm_campaign=ai-experiments)
 models, which answer questions about a document. The Free plan needs no card.
