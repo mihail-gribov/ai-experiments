@@ -58,5 +58,8 @@ python ask.py submit && python ask.py status && python ask.py fetch
 python analyze.py
 ```
 
+The launch of Inola Resolver on AI Lounge, with a video of it answering questions about a lease:
+https://ai.lounge.ai/p/8c21c644-a047-4e32-b744-b81614268f52
+
 Models: [Inola](https://inola.ai/?utm_source=github&utm_medium=repo&utm_campaign=ai-experiments) Decider and
 Resolver, via the API and the Batch API.
